@@ -7,12 +7,12 @@ from typing import Any, Dict, Iterator, List
 import pytest
 from playhouse.sqlite_ext import SqliteExtDatabase
 
-from web3core.db import DB
-from web3core.helpers.database import init_db
-from web3core.models import MODELS
-from web3core.models.chain import Chain
-from web3core.models.types import AddressFields, ChainFields, ContractFields, TxFields
-from web3core.seeds import chain_seeds, contract_seeds
+from ecocore.db import DB
+from ecocore.helpers.database import init_db
+from ecocore.models import MODELS
+from ecocore.models.chain import Chain
+from ecocore.models.types import AddressFields, ChainFields, ContractFields, TxFields
+from ecocore.seeds import chain_seeds, contract_seeds
 
 
 @pytest.fixture(scope="function")

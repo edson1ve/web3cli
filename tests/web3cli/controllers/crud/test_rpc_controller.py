@@ -2,11 +2,11 @@ from typing import List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3core.exceptions import RpcIsInvalid
-from web3core.helpers.seed import seed_chains
-from web3core.models.chain import Chain, Rpc
-from web3core.models.types import ChainFields
+from tests.ecocli.main import Web3CliTest
+from ecocore.exceptions import RpcIsInvalid
+from ecocore.helpers.seed import seed_chains
+from ecocore.models.chain import Chain, Rpc
+from ecocore.models.types import ChainFields
 
 
 def test_rpc_list(chains: List[ChainFields]) -> None:

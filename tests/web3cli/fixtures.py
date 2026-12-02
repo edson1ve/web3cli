@@ -9,7 +9,7 @@ import pytest
 
 import ape
 from tests.seed import seed_local_accounts, seed_local_chain
-from tests.web3cli.main import Web3CliTest
+from tests.ecocli.main import Web3CliTest
 
 
 @pytest.fixture()

@@ -3,13 +3,13 @@ from typing import List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3cli.exceptions import Web3CliError
-from web3core.exceptions import ContractNotFound
-from web3core.helpers.os import read_json
-from web3core.helpers.seed import seed_chains, seed_contracts
-from web3core.models.contract import Contract
-from web3core.models.types import ChainFields, ContractFields
+from tests.ecocli.main import Web3CliTest
+from ecocli.exceptions import EcoError
+from ecocore.exceptions import ContractNotFound
+from ecocore.helpers.os import read_json
+from ecocore.helpers.seed import seed_chains, seed_contracts
+from ecocore.models.contract import Contract
+from ecocore.models.types import ChainFields, ContractFields
 
 
 def test_contract_list(
@@ -113,7 +113,7 @@ def test_contract_add_without_abi_and_type(
     contracts: List[ContractFields], chains: List[ChainFields]
 ) -> None:
     c = contracts[0]
-    with pytest.raises(Web3CliError, match="Either --type or --abi must be provided"):
+    with pytest.raises(EcoError, match="Either --type or --abi must be provided"):
         with Web3CliTest() as app:
             seed_chains(chains)
             app.set_args(

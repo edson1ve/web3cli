@@ -4,13 +4,13 @@ import os
 import secrets
 import string
 
-from web3cli.framework.app import App
+from ecocli.framework.app import App
 
 
 def get_test_config_file() -> str:
     """Path to the config file that the app will use while running tests"""
     return os.path.join(
-        os.path.expanduser("~"), ".web3cli", "config", "web3cli_test.yml"
+        os.path.expanduser("~"), ".ecocli", "config", "web3cli_test.yml"
     )
 
 

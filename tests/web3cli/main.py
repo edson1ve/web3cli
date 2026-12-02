@@ -4,16 +4,16 @@ from typing import Any, List
 from cement import TestApp
 
 from tests import helper
-from web3cli import hooks
-from web3cli.helpers import database
-from web3cli.main import CONFIG, Web3Cli
+from ecocli import hooks
+from ecocli.helpers import database
+from ecocli.main import CONFIG, Web3Cli
 
 # Each time you run the test app, a brand new database
 # will be created, with no seeding
-CONFIG["web3cli"]["db_file"] = os.path.join(
-    os.path.expanduser("~"), ".web3cli", "database", "web3cli_test.sqlite"
+CONFIG["ecocli"]["db_file"] = os.path.join(
+    os.path.expanduser("~"), ".ecocli", "database", "web3cli_test.sqlite"
 )
-CONFIG["web3cli"]["populate_db"] = False
+CONFIG["ecocli"]["populate_db"] = False
 
 
 class Web3CliTest(TestApp, Web3Cli):
@@ -24,7 +24,7 @@ class Web3CliTest(TestApp, Web3Cli):
         self.delete_db = delete_db == True
 
     class Meta:
-        label = "web3cli"
+        label = "ecocli"
 
         config_defaults = CONFIG
 

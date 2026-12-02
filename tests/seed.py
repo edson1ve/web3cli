@@ -3,14 +3,14 @@
 from typing import List
 
 import ape
-from web3cli.exceptions import Web3CliError
-from web3cli.helpers.database import db_ready_or_raise
-from web3cli.main import Web3Cli
-from web3core.helpers.seed import seed_chain
-from web3core.models.chain import Chain
-from web3core.models.contract import Contract
-from web3core.models.signer import Signer
-from web3core.seeds import chain_seeds
+from ecocli.exceptions import EcoError
+from ecocli.helpers.database import db_ready_or_raise
+from ecocli.main import Web3Cli
+from ecocore.helpers.seed import seed_chain
+from ecocore.models.chain import Chain
+from ecocore.models.contract import Contract
+from ecocore.models.signer import Signer
+from ecocore.seeds import chain_seeds
 
 
 def seed_local_chain(app: Web3Cli, chain_name: str, make_default: bool = True) -> Chain:
@@ -48,7 +48,7 @@ def seed_local_accounts(
         )
         # Verify signer addresses
         if signer.address != account.address:
-            raise Web3CliError("Mismatch between ape accounts and signers")
+            raise EcoError("Mismatch between ape accounts and signers")
     # Optionally set default signer
     if default_signer:
         app.set_option("default_signer", default_signer)

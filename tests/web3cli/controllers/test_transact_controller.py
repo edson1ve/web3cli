@@ -5,8 +5,8 @@ from web3.exceptions import Web3ValidationError
 
 import ape
 from tests.seed import seed_local_token
-from tests.web3cli.main import Web3CliTest
-from web3cli.exceptions import Web3CliError
+from tests.ecocli.main import Web3CliTest
+from ecocli.exceptions import EcoError
 
 
 @pytest.mark.local
@@ -19,7 +19,7 @@ from web3cli.exceptions import Web3CliError
                 "tst",
                 "non_existing_function",
             ],
-            Web3CliError,
+            EcoError,
             "Function must be one of",
         ),
         (
@@ -29,7 +29,7 @@ from web3cli.exceptions import Web3CliError
                 "transfer",
                 "0x123",
             ],
-            Web3CliError,
+            EcoError,
             "Function transfer expects 2 arguments",
         ),
         (
@@ -52,7 +52,7 @@ from web3cli.exceptions import Web3CliError
                 "1e18",
                 "--no-call",
             ],
-            Web3CliError,
+            EcoError,
             "Specify a gas limit",
         ),
     ],
@@ -270,7 +270,7 @@ def test_transact_output_receipt_dry_run(
 ) -> None:
     seed_local_token(app, TST)
     with pytest.raises(
-        Web3CliError, match=f"Cannot return '{return_type}' with 'dry_run' option"
+        EcoError, match=f"Cannot return '{return_type}' with 'dry_run' option"
     ):
         app.set_args(
             [

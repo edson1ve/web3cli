@@ -2,11 +2,11 @@ from typing import List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3core.exceptions import AddressIsInvalid, RecordNotFound
-from web3core.helpers.seed import seed_addresses
-from web3core.models.address import Address
-from web3core.models.types import AddressFields
+from tests.ecocli.main import Web3CliTest
+from ecocore.exceptions import AddressIsInvalid, RecordNotFound
+from ecocore.helpers.seed import seed_addresses
+from ecocore.models.address import Address
+from ecocore.models.types import AddressFields
 
 
 def test_address_list(addresses: List[AddressFields]) -> None:

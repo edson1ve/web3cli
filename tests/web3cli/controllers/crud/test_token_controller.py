@@ -5,11 +5,11 @@ import pytest
 
 import ape
 from tests.seed import seed_local_token
-from tests.web3cli.main import Web3CliTest
-from web3core.exceptions import ContractNotFound
-from web3core.helpers.seed import seed_chains, seed_contracts
-from web3core.models.contract import Contract
-from web3core.models.types import ChainFields, ContractFields
+from tests.ecocli.main import Web3CliTest
+from ecocore.exceptions import ContractNotFound
+from ecocore.helpers.seed import seed_chains, seed_contracts
+from ecocore.models.contract import Contract
+from ecocore.models.types import ChainFields, ContractFields
 
 
 def test_token_balance(

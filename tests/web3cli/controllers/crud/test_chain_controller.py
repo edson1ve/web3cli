@@ -2,12 +2,12 @@ from typing import List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3cli.exceptions import Web3CliError
-from web3core.exceptions import RecordNotFound
-from web3core.helpers.seed import seed_chains
-from web3core.models.chain import Chain
-from web3core.models.types import ChainFields
+from tests.ecocli.main import Web3CliTest
+from ecocli.exceptions import EcoError
+from ecocore.exceptions import RecordNotFound
+from ecocore.helpers.seed import seed_chains
+from ecocore.models.chain import Chain
+from ecocore.models.types import ChainFields
 
 
 def test_chain_list(chains: List[ChainFields]) -> None:
@@ -45,7 +45,7 @@ def test_chain_add(chains: List[ChainFields]) -> None:
             assert chain.desc == c["desc"]
         # Add the chain again > exception!
         with Web3CliTest(delete_db=False) as app:
-            with pytest.raises(Web3CliError, match=r"already exists"):
+            with pytest.raises(EcoError, match=r"already exists"):
                 app.set_args(argv).run()
         # Add the chain again with --update option > ok!
         with Web3CliTest(delete_db=False) as app:

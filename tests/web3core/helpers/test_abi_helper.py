@@ -5,9 +5,9 @@ from hexbytes import HexBytes
 from web3.exceptions import InvalidAddress
 from web3.types import ABI, ABIFunctionParams
 
-from web3cli.exceptions import Web3CliError
-from web3core.exceptions import AbiOverflow, NotSupportedYet
-from web3core.helpers.abi import (
+from ecocli.exceptions import EcoError
+from ecocore.exceptions import AbiOverflow, NotSupportedYet
+from ecocore.helpers.abi import (
     decode_function_data,
     get_event_full_signatures,
     get_event_names,
@@ -263,7 +263,7 @@ def test_parse_abi_value_tuple_csv() -> None:
     with pytest.raises(ValueError):
         parse_abi_value("whatever", abi_type="tuple")
     with pytest.raises(
-        Web3CliError, match="Provided 4 values for tuple argument TestTuple, expected 5"
+        EcoError, match="Provided 4 values for tuple argument TestTuple, expected 5"
     ):
         assert parse_abi_value("True,-123,123,hello", abi_input=abi)
     with pytest.raises(NotSupportedYet, match="Tuple of arrays not supported"):
@@ -302,7 +302,7 @@ def test_parse_abi_value_string() -> None:
 def test_parse_abi_value_bytes() -> None:
     assert parse_abi_value("0", "bytes") == HexBytes("0")
     assert parse_abi_value("123", "bytes") == HexBytes("123")
-    assert pytest.raises(Web3CliError, parse_abi_value, "q", "bytes")
+    assert pytest.raises(EcoError, parse_abi_value, "q", "bytes")
 
 
 def test_decode_function_data(erc20_abi: ABI) -> None:

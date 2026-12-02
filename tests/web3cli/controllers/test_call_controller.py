@@ -5,21 +5,21 @@ from web3.exceptions import Web3ValidationError
 
 import ape
 from tests.seed import seed_local_token
-from tests.web3cli.main import Web3CliTest
-from web3cli.exceptions import Web3CliError
-from web3core.helpers.seed import seed_chains, seed_contracts
-from web3core.models.types import ChainFields, ContractFields
-from web3core.seeds.contracts import eth_contract_seeds
+from tests.ecocli.main import Web3CliTest
+from ecocli.exceptions import EcoError
+from ecocore.helpers.seed import seed_chains, seed_contracts
+from ecocore.models.types import ChainFields, ContractFields
+from ecocore.seeds.contracts import eth_contract_seeds
 
 
 @pytest.mark.local
-# Test that calling a non existing function fails with a Web3CliError
+# Test that calling a non existing function fails with a EcoError
 # exception containing the string "Function must be one..."
 def test_call_non_existing_function(
     app: Web3CliTest, TST: ape.contracts.ContractInstance
 ) -> None:
     seed_local_token(app, TST)
-    with pytest.raises(Web3CliError, match="Function must be one of"):
+    with pytest.raises(EcoError, match="Function must be one of"):
         app.set_args(
             [
                 "call",
@@ -38,7 +38,7 @@ def test_call_wrong_number_of_arguments(
     bob: ape.api.AccountAPI,
 ) -> None:
     seed_local_token(app, TST)
-    with pytest.raises(Web3CliError, match="Function transfer expects 2 arguments"):
+    with pytest.raises(EcoError, match="Function transfer expects 2 arguments"):
         app.set_args(
             [
                 "call",
@@ -84,7 +84,7 @@ def test_call_local_token_transfer_without_from(
 ) -> None:
     seed_local_token(app, TST)
     TST.balanceOf(bob.address)
-    with pytest.raises(Web3CliError, match="Please specify a from address"):
+    with pytest.raises(EcoError, match="Please specify a from address"):
         app.set_args(
             [
                 "call",
@@ -251,7 +251,7 @@ def test_call_eth_weth_transfer_without_from_address(
     with Web3CliTest() as app:
         seed_chains(chains)
         seed_contracts([eth_contract_seeds.weth])
-        with pytest.raises(Web3CliError, match="Please specify a from address"):
+        with pytest.raises(EcoError, match="Please specify a from address"):
             app.set_args(
                 [
                     "call",

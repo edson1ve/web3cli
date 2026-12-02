@@ -1,7 +1,7 @@
 import pytest
 
 import ape
-from tests.web3cli.main import Web3CliTest
+from tests.ecocli.main import Web3CliTest
 
 
 @pytest.mark.local

@@ -2,11 +2,11 @@ from typing import List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3core.exceptions import TxNotFound
-from web3core.helpers.seed import seed_chains, seed_txs
-from web3core.models.tx import Tx
-from web3core.models.types import ChainFields, TxFields
+from tests.ecocli.main import Web3CliTest
+from ecocore.exceptions import TxNotFound
+from ecocore.helpers.seed import seed_chains, seed_txs
+from ecocore.models.tx import Tx
+from ecocore.models.types import ChainFields, TxFields
 
 
 def test_history_list(txs: List[TxFields]) -> None:

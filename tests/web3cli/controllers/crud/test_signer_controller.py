@@ -2,13 +2,13 @@ from typing import Any, Dict, List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3cli.exceptions import SignerNotResolved
-from web3cli.helpers.crypto import decrypt_string_with_app_key
-from web3cli.helpers.database import truncate_tables
-from web3core.exceptions import RecordNotFound
-from web3core.helpers.seed import seed_signers
-from web3core.models.signer import Signer
+from tests.ecocli.main import Web3CliTest
+from ecocli.exceptions import SignerNotResolved
+from ecocli.helpers.crypto import decrypt_string_with_app_key
+from ecocli.helpers.database import truncate_tables
+from ecocore.exceptions import RecordNotFound
+from ecocore.helpers.seed import seed_signers
+from ecocore.models.signer import Signer
 
 
 def test_signer_list(signers: List[Dict[str, Any]]) -> None:

@@ -4,7 +4,7 @@ import os
 import ruamel.yaml
 
 from tests import helper
-from tests.web3cli.main import Web3CliTest
+from tests.ecocli.main import Web3CliTest
 
 
 def test_appkey_create() -> None:
@@ -26,7 +26,7 @@ def test_appkey_create() -> None:
         yaml = ruamel.yaml.YAML()
         with open(config_file, "r") as file:
             config = yaml.load(file)
-        app_key = config["web3cli"]["app_key"]
+        app_key = config["ecocli"]["app_key"]
         assert type(app_key) is str
         assert type(ast.literal_eval(app_key)) is bytes
 
@@ -50,7 +50,7 @@ def test_appkey_update() -> None:
         yaml = ruamel.yaml.YAML()
         with open(config_file, "r") as file:
             config = yaml.load(file)
-        app_key = config["web3cli"]["app_key"]
+        app_key = config["ecocli"]["app_key"]
         assert type(app_key) is str
         assert type(ast.literal_eval(app_key)) is bytes
         # .. and the app key should be different to the old app_key

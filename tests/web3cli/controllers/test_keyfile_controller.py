@@ -3,8 +3,8 @@ from typing import Any, Dict, List
 
 import pytest
 
-from tests.web3cli.main import Web3CliTest
-from web3cli.helpers.crypto import decrypt_keyfile_dict
+from tests.ecocli.main import Web3CliTest
+from ecocli.helpers.crypto import decrypt_keyfile_dict
 
 
 def test_keyfile_create(

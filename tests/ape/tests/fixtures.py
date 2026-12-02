@@ -25,7 +25,7 @@ def ape_chain(
     chain: ape.managers.chain.ChainManager,
 ) -> ape.managers.chain.ChainManager:
     """Alias for the 'chain' fixture of Brownie, to avoid naming
-    conflicts with the Chain model of web3core."""
+    conflicts with the Chain model of ecocore."""
     return chain
 
 

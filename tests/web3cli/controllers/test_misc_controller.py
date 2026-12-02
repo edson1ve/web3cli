@@ -7,9 +7,9 @@ import pytest
 from web3 import Web3
 
 import ape
-from tests.web3cli.main import Web3CliTest
-from web3cli.exceptions import Web3CliError
-from web3core.helpers.seed import seed_signers
+from tests.ecocli.main import Web3CliTest
+from ecocli.exceptions import EcoError
+from ecocore.helpers.seed import seed_signers
 
 
 @pytest.mark.local
@@ -230,5 +230,5 @@ def test_keccak_hex(input: str, expected: str) -> None:
 
 def test_keccak_hex_not_a_hexstring() -> None:
     with Web3CliTest() as app:
-        with pytest.raises(Web3CliError, match="Not a hex string"):
+        with pytest.raises(EcoError, match="Not a hex string"):
             app.set_args(["keccak-hex", "qwerty"]).run()

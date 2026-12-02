@@ -4,13 +4,13 @@ from typing import Any, Dict, List
 import pytest
 
 from tests.helper import get_random_string
-from web3core.exceptions import AddressNotResolved
-from web3core.helpers.resolve import resolve_address
-from web3core.helpers.seed import seed_addresses, seed_contracts, seed_signers
-from web3core.models.address import Address
-from web3core.models.contract import Contract
-from web3core.models.signer import Signer
-from web3core.models.types import AddressFields, ContractFields
+from ecocore.exceptions import AddressNotResolved
+from ecocore.helpers.resolve import resolve_address
+from ecocore.helpers.seed import seed_addresses, seed_contracts, seed_signers
+from ecocore.models.address import Address
+from ecocore.models.contract import Contract
+from ecocore.models.signer import Signer
+from ecocore.models.types import AddressFields, ContractFields
 
 
 def test_with_valid_address() -> None:

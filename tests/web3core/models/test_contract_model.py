@@ -3,10 +3,10 @@ from typing import Any
 import pytest
 from web3.types import ABI
 
-from web3core.exceptions import ContractAbiNotResolved
-from web3core.helpers.seed import seed_contract
-from web3core.models.contract import Contract, ContractType
-from web3core.models.types import ContractFields
+from ecocore.exceptions import ContractAbiNotResolved
+from ecocore.helpers.seed import seed_contract
+from ecocore.models.contract import Contract, ContractType
+from ecocore.models.types import ContractFields
 
 
 # Test resolve_abi() with a contract that does not have an ABI

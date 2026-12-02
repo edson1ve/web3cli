@@ -1,4 +1,4 @@
-from web3core.helpers.validation import is_valid_block_identifier
+from ecocore.helpers.validation import is_valid_block_identifier
 
 
 def test_is_valid_block_identifier() -> None:
