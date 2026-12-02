@@ -8,7 +8,7 @@ from ecocli.helpers.render import render, render_yaml
 
 
 class ConfigController(Controller):
-    """Handler of the `w3 config` commands"""
+    """Handler of the `eco config` commands"""
 
     class Meta:
         label = "config"

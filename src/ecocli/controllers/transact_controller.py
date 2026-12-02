@@ -13,7 +13,7 @@ from ecocore.helpers.resolve import resolve_address
 
 
 class TransactController(Controller):
-    """Handler of the `w3 transact` top-level commands"""
+    """Handler of the `eco transact` top-level commands"""
 
     class Meta:
         label = "transact"
@@ -24,8 +24,8 @@ class TransactController(Controller):
         help="""Execute a function in the given smart contract and, by default,
             return the transaction hash. This will cost gas and write to the
             blockchain, unless the --dry-run or --call flags are used. To send
-            tokens, please use `w3 send` as it is easier to use. To see the list
-            of functions in a given contract, run `w3 abi functions <contract>`.""",
+            tokens, please use `eco send` as it is easier to use. To see the list
+            of functions in a given contract, run `eco abi functions <contract>`.""",
         arguments=[
             (["contract"], {"action": "store"}),
             (["function"], {"action": "store"}),

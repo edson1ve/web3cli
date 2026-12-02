@@ -7,7 +7,7 @@ from ecocore.models.address import Address
 
 
 class AddressController(Controller):
-    """Handler of the `w3 address` CRUD commands"""
+    """Handler of the `eco address` CRUD commands"""
 
     class Meta:
         label = "address"

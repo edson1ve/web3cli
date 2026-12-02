@@ -10,7 +10,7 @@ from ecocore.seeds import chain_seeds
 
 
 class ChainController(Controller):
-    """Handler of the `w3 chain` CRUD commands"""
+    """Handler of the `eco chain` CRUD commands"""
 
     class Meta:
         label = "chain"
@@ -126,5 +126,5 @@ class ChainController(Controller):
     def seed(self) -> None:
         chains = Chain.seed(chain_seeds.all, self.app.log.info)
         self.app.log.info(
-            f"Imported {len(chains)} chains, run `w3 chain list` to show them"
+            f"Imported {len(chains)} chains, run `eco chain list` to show them"
         )

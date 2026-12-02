@@ -11,7 +11,7 @@ from ecocore.helpers.resolve import resolve_address
 
 
 class SendController(Controller):
-    """Handler of the `w3 send` command"""
+    """Handler of the `eco send` command"""
 
     class Meta:
         label = "send"

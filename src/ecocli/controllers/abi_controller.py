@@ -20,7 +20,7 @@ from ecocore.models.contract import Contract, ContractType
 
 
 class AbiController(Controller):
-    """Handler of the `w3 abi` commands"""
+    """Handler of the `eco abi` commands"""
 
     class Meta:
         label = "abi"

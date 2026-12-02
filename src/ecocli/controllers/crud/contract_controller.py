@@ -11,7 +11,7 @@ from ecocore.seeds import contract_seeds
 
 
 class ContractController(Controller):
-    """Handler of the `w3 contract` CRUD commands"""
+    """Handler of the `eco contract` CRUD commands"""
 
     class Meta:
         label = "contract"
@@ -138,5 +138,5 @@ class ContractController(Controller):
     def seed(self) -> None:
         seed_contracts(contract_seeds.all)
         self.app.log.info(
-            f"Imported {len(contract_seeds.all)} contracts, run `w3 contract list` to show them"
+            f"Imported {len(contract_seeds.all)} contracts, run `eco contract list` to show them"
         )

@@ -10,7 +10,7 @@ from ecocli.helpers.render import render
 
 
 class TxController(Controller):
-    """Handler of the `w3 tx` commands"""
+    """Handler of the `eco tx` commands"""
 
     class Meta:
         label = "tx"

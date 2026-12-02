@@ -19,7 +19,7 @@ from ecocore.helpers.validation import is_valid_url
 
 
 class SubscribeController(Controller):
-    """Handler of the `w3 subscribe` commands"""
+    """Handler of the `eco subscribe` commands"""
 
     class Meta:
         label = "subscribe"

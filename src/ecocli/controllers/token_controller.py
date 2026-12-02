@@ -17,7 +17,7 @@ from ecocore.models.contract import Contract
 
 
 class TokenController(Controller):
-    """Handler of the `w3 token` command"""
+    """Handler of the `eco token` command"""
 
     class Meta:
         label = "token"
@@ -204,9 +204,9 @@ class TokenController(Controller):
         allowance = allowance_in_wei / 10**decimals
         render(self.app, allowance)
 
-    @ex(help="Transfer tokens.  Not implemented yet.  Use `w3 send` instead.")
+    @ex(help="Transfer tokens.  Not implemented yet.  Use `eco send` instead.")
     def transfer(self) -> None:
-        self.app.log.warning("Not implemented yet.  Use `w3 send` instead.")
+        self.app.log.warning("Not implemented yet.  Use `eco send` instead.")
 
     @ex(
         help="Show the total supply of the given token",

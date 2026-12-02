@@ -10,7 +10,7 @@ from ecocore.models.tx import Tx
 
 
 class HistoryController(Controller):
-    """Handler of the `w3 history` CRUD commands"""
+    """Handler of the `eco history` CRUD commands"""
 
     class Meta:
         label = "history"

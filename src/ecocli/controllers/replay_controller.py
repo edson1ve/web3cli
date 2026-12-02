@@ -9,7 +9,7 @@ from ecocore.helpers.misc import yes_or_exit
 
 
 class ReplayController(Controller):
-    """Handler of the `w3 replay` commands"""
+    """Handler of the `eco replay` commands"""
 
     class Meta:
         label = "replay"

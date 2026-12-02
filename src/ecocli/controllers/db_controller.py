@@ -8,7 +8,7 @@ from ecocore.helpers.misc import yes_or_exit
 
 
 class DbController(Controller):
-    """Base controller for the `w3 db` command"""
+    """Base controller for the `eco db` command"""
 
     class Meta:
         label = "db"

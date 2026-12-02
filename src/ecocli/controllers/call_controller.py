@@ -16,7 +16,7 @@ from ecocore.helpers.resolve import resolve_address
 
 
 class CallController(Controller):
-    """Handler of the `w3 call` top-level commands"""
+    """Handler of the `eco call` top-level commands"""
 
     class Meta:
         label = "call"
@@ -24,7 +24,7 @@ class CallController(Controller):
         stacked_on = "base"
 
     @ex(
-        help="Simulate calling a function in the given smart contract using eth_call, and return the function output. This will not cost gas nor write to the blockchain. To see the list of functions in a given contract, run `w3 abi functions <contract>`.",
+        help="Simulate calling a function in the given smart contract using eth_call, and return the function output. This will not cost gas nor write to the blockchain. To see the list of functions in a given contract, run `eco abi functions <contract>`.",
         arguments=[
             (["contract"], {"action": "store"}),
             (["function"], {"action": "store"}),

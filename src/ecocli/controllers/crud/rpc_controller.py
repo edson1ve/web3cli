@@ -7,7 +7,7 @@ from ecocore.models.chain import Rpc
 
 
 class RpcController(Controller):
-    """Handler of the `w3 rpc` CRUD commands"""
+    """Handler of the `eco rpc` CRUD commands"""
 
     class Meta:
         label = "rpc"
@@ -51,7 +51,7 @@ class RpcController(Controller):
             (
                 ["id"],
                 {
-                    "help": "ID of the rpc; run `w3 rpc list` to list the IDs",
+                    "help": "ID of the rpc; run `eco rpc list` to list the IDs",
                     "type": int,
                 },
             ),
@@ -67,7 +67,7 @@ class RpcController(Controller):
             (
                 ["id"],
                 {
-                    "help": "ID of the RPC to show; run `w3 rpc list` to list the IDs",
+                    "help": "ID of the RPC to show; run `eco rpc list` to list the IDs",
                     "nargs": "?",
                     "type": int,
                 },
@@ -90,7 +90,7 @@ class RpcController(Controller):
             (
                 ["ids"],
                 {
-                    "help": "IDs of the rpc to delete; run `w3 rpc list` to list the IDs",
+                    "help": "IDs of the rpc to delete; run `eco rpc list` to list the IDs",
                     "nargs": "+",
                     "type": int,
                 },

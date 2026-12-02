@@ -34,7 +34,7 @@ class BaseController(Controller):
         """Parse global arguments"""
 
         # Do nothing if no command is invoked (for example
-        # if one simply runs `w3` or `w3 db`)
+        # if one simply runs `w3` or `eco db`)
         if not args.get_command(self.app):
             return
 
