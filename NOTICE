@@ -1,0 +1,13 @@
+eco-cli — Copyright y atribución
+================================
+
+Este proyecto es una adaptación (fork) de **web3cli**, creado por
+coccoinomane: https://github.com/coccoinomane/web3cli
+
+El código original de web3cli está licenciado bajo la licencia MIT
+(véase el fichero LICENSE, que se conserva intacto). La adaptación
+«eco — el CLI nativo del ecosistema GOLDT» mantiene la misma
+licencia MIT para el conjunto.
+
+Componentes de terceros conservados del original:
+- web3cli / web3core (coccoinomane), licencia MIT.

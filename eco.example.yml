@@ -1,0 +1,48 @@
+### Fichero de configuración de eco
+###
+### Copia este fichero a eco.yml para ajustes locales.
+###
+### Copia este fichero a ~/.eco/config/eco.yml para ajustes
+### globales.  Los ajustes locales tienen precedencia sobre
+### los globales.
+###
+### Todos los ajustes pueden sobrescribirse con variables de
+### entorno; por ejemplo: 'ECO_DEFAULT_CHAIN=bnb'. Los valores
+### de las variables de entorno tienen precedencia sobre los
+### ficheros de configuración.
+---
+
+eco:
+  ### Activa el nivel de depuración de la aplicación
+  debug: false
+  ### Cadena a usar salvo que se indique otra (bsct = BSC
+  ### testnet, la del ecosistema; bnb = BSC mainnet)
+  default_chain: bsct
+  ### Valor por defecto de la propina máxima (priority fee)
+  default_priority_fee: 0.0001
+  ### Ubicación de la base de datos; se crea si no existe.
+  db_file: ~/.eco/database/eco.sqlite
+  ### Precargar eco con las cadenas y contratos de la casa.
+  ### Solo actúa si la base de datos no existe, p. ej. tras
+  ### borrarla con `eco db delete`
+  populate_db: true
+  ### Formato de las tablas; ver https://pypi.org/project/tabulate/
+  output_table_format: fancy_grid
+  ### Ancho al que se cortan los valores en las tablas
+  output_table_wrap: 40
+  ### Tiempo de espera al enviar una notificación (subscribe --post)
+  post_callback_timeout: 15
+
+log.colorlog:
+  ### Dónde vive el fichero de log (sin fichero por defecto)
+  file: null
+  ### Nivel de log. Uno de: info, warning, error, fatal, debug
+  level: info
+  ### Si se registra también en consola
+  to_console: true
+  ### Rotar el fichero de log al llegar a max_bytes
+  rotate: false
+  ### Tamaño máximo del fichero de log antes de rotar
+  max_bytes: 512000
+  ### Número máximo de ficheros de log a conservar
+  max_files: 4
