@@ -24,12 +24,4 @@ btcb: ContractFields = {
     "chain": "bnb",
 }
 
-pancakeswap_v2: ContractFields = {
-    "name": "pancakeswap_v2",
-    "desc": "PancakeSwap: Router v2",
-    "type": "uniswap_v2",
-    "address": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
-    "chain": "bnb",
-}
-
-all = [busd, usdt, btcb, pancakeswap_v2]
+all = [busd, usdt, btcb]
